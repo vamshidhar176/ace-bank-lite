@@ -1,0 +1,227 @@
+/* ================================
+   ACE BANK - ORANGE BLACK THEME
+   ================================ */
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111;   /* Black background */
+    color: white;
+}
+
+/* Header */
+header {
+    background-color: #000;   /* Pure black */
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #ff7a00;   /* Orange */
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+header a:hover {
+    color: #ff7a00;
+}
+
+/* Main Card (Login / Signup Box) */
+.auth-card {
+    background-color: #1c1c1c;  /* Dark grey */
+    width: 350px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(255, 122, 0, 0.4);
+}
+
+.auth-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ff7a00;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #444;
+    border-radius: 4px;
+    background-color: #000;
+    color: white;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ff7a00;
+}
+
+/* Checkbox Section */
+.checkbox-group {
+    margin-top: 10px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #ff7a00;
+    border: none;
+    border-radius: 4px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff9500;
+}
+
+/* Links */
+a {
+    color: #ff7a00;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #000;
+}
+
+
+
+/* Wrapper to center content */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Center the auth card */
+.auth-card {
+    background-color: #1c1c1c;
+    width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(255, 122, 0, 0.4);
+}
+
+/* Form controls spacing */
+.form-control {
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #333;
+    border-radius: 4px;
+    background-color: #000;
+    color: white;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff7a00;
+    border: none;
+    border-radius: 4px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #ffa733;
+}
+
+/* Remove default ul styling */
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+/* Align nav to right */
+.header-actions {
+    display: flex;
+    align-items: center;
+}
+
+/* Make header proper flex */
+header {
+    background-color: #000;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Hero Section */
+.hero {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 40px;
+}
+
+/* Big heading */
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+/* Hero buttons */
+.hero a {
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.hero img {
+    margin-top: 30px;
+    max-width: 400px;
+}
+
